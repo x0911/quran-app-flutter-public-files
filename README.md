@@ -14,7 +14,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | :--- | :--- | :--- | :--- |
 | `v9.0.0` | `quran_ai_model_android.zip` | 55.24 MB | 99 |
 | `v9.0.0` | `quran_ai_model_ios.zip` | 112.79 MB | 61 |
-| `v8.0.0` | `hafs_1442_lines.zip` | 85.19 MB | 1,841 |
+| `v8.0.0` | `hafs_1442_lines.zip` | 85.19 MB | 1,873 |
 | `v8.0.0` | `patch_shoba_v2.zip` | 22.39 MB | 6 |
 | `v8.0.0` | `patch_shoba_v3.zip` | 128.19 MB | 5 |
 | `v8.0.0` | `patch_shoba_v4.zip` | 128.19 MB | 4 |
@@ -27,7 +27,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v7.0.0` | `warsh_svg_lines.tar.xz` | 94.53 MB | 1 |
 | `v7.0.0` | `warsh_svg_lines.zip` | 138.97 MB | 8 |
 | `v6.0.0` | `images_1260_shoba.zip` | 200.36 MB | 0 |
-| `v5.0.0` | `abdulaziz_zahrani.zip` | 864.38 MB | 3 |
+| `v5.0.0` | `abdulaziz_zahrani.zip` | 864.38 MB | 4 |
 | `v5.0.0` | `abdullah_basfar.zip` | 825.03 MB | 17 |
 | `v5.0.0` | `abdulrahman_alshahat.zip` | 634.69 MB | 3 |
 | `v5.0.0` | `abdul_basit_mujawwad.zip` | 1647.70 MB | 21 |
@@ -37,21 +37,21 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v5.0.0` | `ahmad_nauina.zip` | 794.64 MB | 5 |
 | `v5.0.0` | `ahmed_bin_ali.zip` | 1436.39 MB | 10 |
 | `v5.0.0` | `akram_al_alaqmi.zip` | 730.63 MB | 3 |
-| `v5.0.0` | `alafasy.zip` | 1628.70 MB | 37 |
+| `v5.0.0` | `alafasy.zip` | 1628.70 MB | 40 |
 | `v5.0.0` | `ali_hajjaj_alsouasi.zip` | 803.93 MB | 2 |
 | `v5.0.0` | `ali_jabbar.zip` | 700.54 MB | 6 |
 | `v5.0.0` | `almuaiqly.zip` | 585.88 MB | 18 |
 | `v5.0.0` | `ayman_suwaid.zip` | 1052.36 MB | 14 |
 | `v5.0.0` | `aziz_alili.zip` | 694.68 MB | 2 |
 | `v5.0.0` | `bandar_baleela.zip` | 785.87 MB | 3 |
-| `v5.0.0` | `dussary.zip` | 1433.73 MB | 18 |
+| `v5.0.0` | `dussary.zip` | 1433.73 MB | 29 |
 | `v5.0.0` | `faras_abad.zip` | 594.02 MB | 25 |
 | `v5.0.0` | `ghamdi.zip` | 425.97 MB | 33 |
 | `v5.0.0` | `hani_rifai.zip` | 701.84 MB | 2 |
 | `v5.0.0` | `hudhaify.zip` | 1653.44 MB | 13 |
 | `v5.0.0` | `husary.zip` | 1150.47 MB | 58 |
 | `v5.0.0` | `husary_iza3a.zip` | 811.11 MB | 8 |
-| `v5.0.0` | `husary_mujawwad.zip` | 1698.23 MB | 24 |
+| `v5.0.0` | `husary_mujawwad.zip` | 1698.23 MB | 25 |
 | `v5.0.0` | `ibraheem_akhdar.zip` | 464.77 MB | 4 |
 | `v5.0.0` | `ibrahim_walk.zip` | 488.09 MB | 2 |
 | `v5.0.0` | `ibrahim_warsh.zip` | 1030.46 MB | 4 |
@@ -84,7 +84,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v4.0.0` | `quran.ar.english.db.zip` | 0.42 MB | 2 |
 | `v4.0.0` | `quran.ar.farsi.db.zip` | 0.45 MB | 0 |
 | `v4.0.0` | `quran.ar.french-hameedullah.db.zip` | 0.35 MB | 3 |
-| `v4.0.0` | `quran.ar.french.db.zip` | 0.38 MB | 1 |
+| `v4.0.0` | `quran.ar.french.db.zip` | 0.38 MB | 2 |
 | `v4.0.0` | `quran.ar.german.db.zip` | 0.34 MB | 1 |
 | `v4.0.0` | `quran.ar.hausa.db.zip` | 0.31 MB | 1 |
 | `v4.0.0` | `quran.ar.hindi.db.zip` | 0.43 MB | 1 |
@@ -177,9 +177,9 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v1.0.0` | `quran-surah-pages.zip` | 0.23 MB | 13 |
 | `v1.0.0` | `ui-fonts.zip` | 2.04 MB | 12 |
 
-**Total Asset Downloads across all releases:** `3,388`
+**Total Asset Downloads across all releases:** `3,437`
 
-*Last updated: 2026-11-30 05:01 UTC*
+*Last updated: 2026-12-01 12:57 UTC*
 <!-- DOWNLOAD_STATS_END -->
 
 ---
