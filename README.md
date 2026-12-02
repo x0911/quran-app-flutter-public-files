@@ -14,7 +14,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | :--- | :--- | :--- | :--- |
 | `v9.0.0` | `quran_ai_model_android.zip` | 55.24 MB | 99 |
 | `v9.0.0` | `quran_ai_model_ios.zip` | 112.79 MB | 61 |
-| `v8.0.0` | `hafs_1442_lines.zip` | 85.19 MB | 1,873 |
+| `v8.0.0` | `hafs_1442_lines.zip` | 85.19 MB | 1,903 |
 | `v8.0.0` | `patch_shoba_v2.zip` | 22.39 MB | 6 |
 | `v8.0.0` | `patch_shoba_v3.zip` | 128.19 MB | 5 |
 | `v8.0.0` | `patch_shoba_v4.zip` | 128.19 MB | 4 |
@@ -22,7 +22,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v8.0.0` | `patch_warsh_v3.zip` | 138.96 MB | 6 |
 | `v8.0.0` | `shoba_1260_lines.zip` | 101.38 MB | 63 |
 | `v8.0.0` | `shoba_svg_lines.zip` | 128.19 MB | 6 |
-| `v8.0.0` | `warsh_1260_lines.zip` | 97.97 MB | 82 |
+| `v8.0.0` | `warsh_1260_lines.zip` | 97.97 MB | 83 |
 | `v8.0.0` | `warsh_svg_lines.zip` | 138.96 MB | 7 |
 | `v7.0.0` | `warsh_svg_lines.tar.xz` | 94.53 MB | 1 |
 | `v7.0.0` | `warsh_svg_lines.zip` | 138.97 MB | 8 |
@@ -116,7 +116,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v4.0.0` | `quran.ar.turkish.rwwad.db.zip` | 0.34 MB | 0 |
 | `v4.0.0` | `quran.ar.turkish.shaban.db.zip` | 0.32 MB | 0 |
 | `v4.0.0` | `quran.ar.turkish.shahin.db.zip` | 0.36 MB | 0 |
-| `v4.0.0` | `quran.ar.urdu.db.zip` | 0.40 MB | 5 |
+| `v4.0.0` | `quran.ar.urdu.db.zip` | 0.40 MB | 6 |
 | `v4.0.0` | `quran.ar.uyghur.db.zip` | 0.51 MB | 1 |
 | `v4.0.0` | `quran.ar.uzbek.db.zip` | 0.52 MB | 6 |
 | `v4.0.0` | `quran.ar.Vetnami.db.zip` | 0.39 MB | 0 |
@@ -177,9 +177,9 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v1.0.0` | `quran-surah-pages.zip` | 0.23 MB | 13 |
 | `v1.0.0` | `ui-fonts.zip` | 2.04 MB | 12 |
 
-**Total Asset Downloads across all releases:** `3,437`
+**Total Asset Downloads across all releases:** `3,469`
 
-*Last updated: 2026-12-01 12:57 UTC*
+*Last updated: 2026-12-02 19:06 UTC*
 <!-- DOWNLOAD_STATS_END -->
 
 ---
