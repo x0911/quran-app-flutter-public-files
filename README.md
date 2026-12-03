@@ -14,7 +14,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | :--- | :--- | :--- | :--- |
 | `v9.0.0` | `quran_ai_model_android.zip` | 55.24 MB | 99 |
 | `v9.0.0` | `quran_ai_model_ios.zip` | 112.79 MB | 61 |
-| `v8.0.0` | `hafs_1442_lines.zip` | 85.19 MB | 1,903 |
+| `v8.0.0` | `hafs_1442_lines.zip` | 85.19 MB | 1,920 |
 | `v8.0.0` | `patch_shoba_v2.zip` | 22.39 MB | 6 |
 | `v8.0.0` | `patch_shoba_v3.zip` | 128.19 MB | 5 |
 | `v8.0.0` | `patch_shoba_v4.zip` | 128.19 MB | 4 |
@@ -170,16 +170,16 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v3.0.0` | `quran_offline_library.tar.xz` | 21.18 MB | 183 |
 | `v3.0.0` | `quran_offline_library.zip` | 41.79 MB | 1 |
 | `v3.0.0` | `wbw-translation.zip` | 1.65 MB | 1 |
-| `v2.0.0` | `visual_refs_images.zip` | 3.51 MB | 0 |
+| `v2.0.0` | `visual_refs_images.zip` | 3.51 MB | 1 |
 | `v1.0.0` | `decorations.zip` | 14.97 MB | 12 |
 | `v1.0.0` | `pfont.zip` | 41.73 MB | 16 |
 | `v1.0.0` | `quran-pages.zip` | 0.44 MB | 14 |
 | `v1.0.0` | `quran-surah-pages.zip` | 0.23 MB | 13 |
 | `v1.0.0` | `ui-fonts.zip` | 2.04 MB | 12 |
 
-**Total Asset Downloads across all releases:** `3,469`
+**Total Asset Downloads across all releases:** `3,487`
 
-*Last updated: 2026-12-02 19:06 UTC*
+*Last updated: 2026-12-03 22:46 UTC*
 <!-- DOWNLOAD_STATS_END -->
 
 ---
