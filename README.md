@@ -179,7 +179,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 
 **Total Asset Downloads across all releases:** `4,294`
 
-*Last updated: 2026-12-26 03:47 UTC*
+*Last updated: 2026-12-27 03:21 UTC*
 <!-- DOWNLOAD_STATS_END -->
 
 ---
