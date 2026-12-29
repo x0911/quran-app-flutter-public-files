@@ -14,7 +14,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | :--- | :--- | :--- | :--- |
 | `v9.0.0` | `quran_ai_model_android.zip` | 55.24 MB | 100 |
 | `v9.0.0` | `quran_ai_model_ios.zip` | 112.79 MB | 62 |
-| `v8.0.0` | `hafs_1442_lines.zip` | 85.19 MB | 2,052 |
+| `v8.0.0` | `hafs_1442_lines.zip` | 85.19 MB | 2,054 |
 | `v8.0.0` | `patch_shoba_v2.zip` | 22.39 MB | 7 |
 | `v8.0.0` | `patch_shoba_v3.zip` | 128.19 MB | 6 |
 | `v8.0.0` | `patch_shoba_v4.zip` | 128.19 MB | 5 |
@@ -55,13 +55,13 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v5.0.0` | `ibraheem_akhdar.zip` | 464.77 MB | 30 |
 | `v5.0.0` | `ibrahim_walk.zip` | 488.09 MB | 3 |
 | `v5.0.0` | `ibrahim_warsh.zip` | 1030.46 MB | 10 |
-| `v5.0.0` | `mahmoud_ali_albana.zip` | 699.14 MB | 23 |
+| `v5.0.0` | `mahmoud_ali_albana.zip` | 699.14 MB | 25 |
 | `v5.0.0` | `minshawi_murattal.zip` | 780.38 MB | 119 |
 | `v5.0.0` | `minsha_mujawwad.zip` | 1649.84 MB | 21 |
 | `v5.0.0` | `mostafa_ismaeel.zip` | 776.60 MB | 8 |
 | `v5.0.0` | `muhammad_ayyoub.zip` | 1773.39 MB | 11 |
 | `v5.0.0` | `muhammad_jibreel.zip` | 1431.11 MB | 11 |
-| `v5.0.0` | `qatami.zip` | 729.55 MB | 15 |
+| `v5.0.0` | `qatami.zip` | 729.55 MB | 16 |
 | `v5.0.0` | `sahl_yaseen.zip` | 656.41 MB | 3 |
 | `v5.0.0` | `salah_budair.zip` | 556.33 MB | 6 |
 | `v5.0.0` | `shatri.zip` | 1364.92 MB | 12 |
@@ -177,9 +177,9 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v1.0.0` | `quran-surah-pages.zip` | 0.23 MB | 14 |
 | `v1.0.0` | `ui-fonts.zip` | 2.04 MB | 13 |
 
-**Total Asset Downloads across all releases:** `4,301`
+**Total Asset Downloads across all releases:** `4,306`
 
-*Last updated: 2026-12-28 03:51 UTC*
+*Last updated: 2026-12-29 05:15 UTC*
 <!-- DOWNLOAD_STATS_END -->
 
 ---
