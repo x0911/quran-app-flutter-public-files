@@ -14,7 +14,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | :--- | :--- | :--- | :--- |
 | `v9.0.0` | `quran_ai_model_android.zip` | 55.24 MB | 100 |
 | `v9.0.0` | `quran_ai_model_ios.zip` | 112.79 MB | 62 |
-| `v8.0.0` | `hafs_1442_lines.zip` | 85.19 MB | 2,055 |
+| `v8.0.0` | `hafs_1442_lines.zip` | 85.19 MB | 2,058 |
 | `v8.0.0` | `patch_shoba_v2.zip` | 22.39 MB | 7 |
 | `v8.0.0` | `patch_shoba_v3.zip` | 128.19 MB | 6 |
 | `v8.0.0` | `patch_shoba_v4.zip` | 128.19 MB | 5 |
@@ -45,8 +45,8 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v5.0.0` | `aziz_alili.zip` | 694.68 MB | 3 |
 | `v5.0.0` | `bandar_baleela.zip` | 785.87 MB | 4 |
 | `v5.0.0` | `dussary.zip` | 1433.73 MB | 37 |
-| `v5.0.0` | `faras_abad.zip` | 594.02 MB | 36 |
-| `v5.0.0` | `ghamdi.zip` | 425.97 MB | 70 |
+| `v5.0.0` | `faras_abad.zip` | 594.02 MB | 37 |
+| `v5.0.0` | `ghamdi.zip` | 425.97 MB | 71 |
 | `v5.0.0` | `hani_rifai.zip` | 701.84 MB | 3 |
 | `v5.0.0` | `hudhaify.zip` | 1653.44 MB | 16 |
 | `v5.0.0` | `husary.zip` | 1150.47 MB | 117 |
@@ -57,7 +57,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v5.0.0` | `ibrahim_warsh.zip` | 1030.46 MB | 10 |
 | `v5.0.0` | `mahmoud_ali_albana.zip` | 699.14 MB | 25 |
 | `v5.0.0` | `minshawi_murattal.zip` | 780.38 MB | 119 |
-| `v5.0.0` | `minsha_mujawwad.zip` | 1649.84 MB | 23 |
+| `v5.0.0` | `minsha_mujawwad.zip` | 1649.84 MB | 24 |
 | `v5.0.0` | `mostafa_ismaeel.zip` | 776.60 MB | 8 |
 | `v5.0.0` | `muhammad_ayyoub.zip` | 1773.39 MB | 11 |
 | `v5.0.0` | `muhammad_jibreel.zip` | 1431.11 MB | 11 |
@@ -100,7 +100,7 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v4.0.0` | `quran.ar.pashto.db.zip` | 0.43 MB | 1 |
 | `v4.0.0` | `quran.ar.persian-tagi.db.zip` | 0.40 MB | 1 |
 | `v4.0.0` | `quran.ar.persian.db.zip` | 0.45 MB | 4 |
-| `v4.0.0` | `quran.ar.port.db.zip` | 0.31 MB | 2 |
+| `v4.0.0` | `quran.ar.port.db.zip` | 0.31 MB | 3 |
 | `v4.0.0` | `quran.ar.qurtubi.db.zip` | 10.53 MB | 1 |
 | `v4.0.0` | `quran.ar.sa3dy.db.zip` | 3.65 MB | 1 |
 | `v4.0.0` | `quran.ar.spanish.db.zip` | 0.34 MB | 3 |
@@ -177,9 +177,9 @@ This repository hosts the static Quran text-rendering asset bundle (per-page cus
 | `v1.0.0` | `quran-surah-pages.zip` | 0.23 MB | 14 |
 | `v1.0.0` | `ui-fonts.zip` | 2.04 MB | 13 |
 
-**Total Asset Downloads across all releases:** `4,344`
+**Total Asset Downloads across all releases:** `4,351`
 
-*Last updated: 2027-01-01 04:35 UTC*
+*Last updated: 2027-01-02 03:59 UTC*
 <!-- DOWNLOAD_STATS_END -->
 
 ---
